@@ -1,0 +1,70 @@
+/* Background colours with gradient, font and padding */
+body {
+  font-family: Sans-serif;
+  padding: 25px;
+  background-image: linear-gradient(to bottom right, #12c2e9, #c471ed, #f64f59);
+}
+
+/* Header section formatting. */
+.header {
+  border-radius: 10px;
+  padding: 10px;
+  font-family: Segoe UI;
+  font-size: 40px;
+  text-align: center;
+  text-shadow: 2px 2px 5px blue;
+  background: white;
+}
+
+/* Creating center effect for images. */
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Creating card effect for articles with rounded borders. */
+.card {
+   border-radius: 10px;
+   background-color: white;
+   padding: 20px;
+   margin-top: 20px;
+}
+
+/* Changing card background colour for second article. */
+.card2 {
+   border-radius: 10px;
+   background-color: #E8E8E8;
+   padding: 20px;
+   margin-top: 20px;
+}
+
+/* Formatting captions for images. */
+figcaption {
+  color: #303030;
+  font-style: italic;
+  padding: 2px;
+  text-align: center;
+}
+/* Formatting gallery of four images to all fit together horizontally and have borders. */
+div.gallery {
+  margin: 4px;
+  border: 1px solid #ccc;
+  float: left;
+  width: 24%;
+}
+
+/* Setting how much of the 24% width allotment each gallery image can use and their height, otherwise they're too big and overlap. */
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+/* Changing border on gallery images to blue when hovered over. */
+div.gallery:hover {
+  border: 1px solid darkblue;
+}
+
+/* Changing the counter (1/2/3) at the start of each article to be bigger, to closer match the titles of each article. */
+ol li::marker {
+    font-size: 1.5em;
